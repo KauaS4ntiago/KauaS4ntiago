@@ -18,7 +18,7 @@
 
 ## 👋 About me
 
-- 🪪 19 years old, Pernambuco | Brazil
+- 🪪 20 years old, Pernambuco | Brazil
 - 🎓 Studying **Information Systems**
 - 💼 Experience in a **technology residency** building RESTful APIs, using Docker and agile methodologies
 - 🔍 Looking for opportunities as a **junior developer / intern**
